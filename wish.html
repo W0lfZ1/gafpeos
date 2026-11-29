@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Một Vũ Trụ Nhỏ Dành Riêng Cho Elm</title>
+    <link rel="stylesheet" href="style.css?v=20261129-9">
+</head>
+
+<body>
+    <div class="stars"></div>
+    <nav><b>✧ THE BIRTHDAY UNIVERSE</b>
+        <div><button onclick="language('vi')">vi</button><button onclick="language('ko')">KR</button></div>
+    </nav>
+    <main>
+        <section><small>✦ MAKE A WISH</small>
+            <h2 data-vi="Ước một điều nhé!" data-ko="소원을 빌어 봐!"></h2>
+            <p data-vi="Nhắm mắt một chút, nghĩ về điều em mong muốn nhất…" data-ko="잠시 눈을 감고 가장 바라는 걸 떠올려 봐…"></p>
+            <div class="gift" id="cake">🎂</div><button class="gold" data-vi="Thổi nến ✧" data-ko="촛불 끄기 ✧"
+                onclick="blow(this)"></button>
+            <div id="wishDone" hidden>
+                <p data-vi="Mong điều ước ấy thành hiện thực." data-ko="그 소원이 꼭 이루어지길."></p><button class="gold"
+                    data-vi="Hình như vẫn còn gì đó…" data-ko="뭔가 더 남아 있는 것 같아…" onclick="go('gift.html')"></button>
+            </div>
+        </section>
+    </main>
+    <footer>MỘT VŨ TRỤ NHỎ, DÀNH RIÊNG CHO EM ✦ ✦</footer>
+    <script src="config.js"></script>
+    <script src="script.js?v=20261129-10"></script>
+</body>
+
+</html>

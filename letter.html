@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Một Vũ Trụ Nhỏ Dành Riêng Cho Em</title>
+
+    <!-- Font Roboto hỗ trợ tiếng Việt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS giao diện gốc -->
+    <link rel="stylesheet" href="style.css?v=20261129-9">
+
+    <style>
+        /* Chỉ đổi font dòng chữ ký */
+        #signature {
+            font-family: "Roboto", Arial, sans-serif;
+            font-size: 16px;
+            font-style: italic;
+            font-weight: 400;
+            line-height: 1.7;
+            letter-spacing: normal;
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="stars"></div>
+
+    <nav>
+        <b>✧ VŨ TRỤ CỦA RIÊNG EM</b>
+
+        <div>
+            <button type="button" onclick="language('vi')">VI</button>
+            <button type="button" onclick="language('ko')">KR</button>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <small>✧ Một bức thư dành cho elm</small>
+
+            <h2 id="letterTitle"></h2>
+
+            <div class="gift">✉️</div>
+
+            <button
+                type="button"
+                class="gold"
+                data-vi="MỞ THƯ"
+                data-ko="편지 열기"
+                onclick="reveal('envelope', this)"
+            ></button>
+
+            <div id="envelope" hidden>
+                <article>
+                    <h3 id="dear"></h3>
+
+                    <p id="letter"></p>
+
+                    <div class="sign" id="signature"></div>
+                </article>
+
+                <button
+                    type="button"
+                    class="gold"
+                    data-vi="Còn một điều nữa"
+                    data-ko="아직 하나 더 있어…"
+                    onclick="go('wish.html')"
+                ></button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        MỘT VŨ TRỤ NHỎ, DÀNH RIÊNG CHO EM ✦ ✦
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js?v=20261129-10"></script>
+</body>
+
+</html>
